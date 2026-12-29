@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8">
+<meta property="og:title" content="Catálogo Soltar"><meta property="og:description" content="Banquetas, bancos, sillones y mesas. Hacemos envíos a todo el país.">
+<title>Catálogo Soltar</title>
+<meta name="description" content="Banquetas, bancos, sillones y mesas Soltar. Mirá los colores, las estructuras y las alturas, y consultanos por WhatsApp. Hacemos envíos a todo el país.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&display=swap">
+<style>
+:root{color-scheme:light;--bg:#f4f1e8;--foto:#eee8dc;--line:#d8d0c1;--ink:#1f3438;--soft:#536165;--cel:#c3dfea;}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 'DM Sans',system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,p{margin:0}h1,h2{font-weight:400;line-height:1.08;letter-spacing:-.04em;text-wrap:balance}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;padding:0}
+[hidden]{display:none!important}
+:focus{outline:none}.tecla :focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+svg,img{display:block;width:100%;height:100%;object-fit:cover}
+.w{max-width:1240px;margin:auto;padding-inline:clamp(16px,4vw,40px)}
+header{position:sticky;top:0;z-index:2;background:var(--bg);border-bottom:1px solid var(--line)}
+header .w{display:flex;align-items:center;justify-content:space-between;height:88px;gap:16px}
+#inicio{flex:none;margin-left:-6px;padding:6px;border-radius:8px}
+.menu{display:flex;gap:4px;margin-left:auto}
+.menu button{min-height:44px;padding:0 14px;font-weight:500}
+.menu span{padding-block:4px;border-bottom:2px solid transparent;transition:border-color .2s}
+.menu button[aria-pressed=false]:hover span{border-color:var(--cel)}.menu [aria-pressed=true] span{border-color:var(--ink)}
+#hamb{display:none;place-items:center;width:44px;height:44px;margin-right:-10px}#hamb svg{width:26px;height:26px}
+#hamb[aria-expanded=true] .a,#hamb[aria-expanded=false] .x{display:none}
+@media(min-width:721px){.menu{opacity:0;visibility:hidden;transition:opacity .25s,visibility .25s}.baja .menu{opacity:1;visibility:visible}}
+@media(max-width:720px){#hamb{display:grid}.menu{display:none;position:absolute;inset:100% 0 auto;flex-direction:column;gap:0;padding:8px clamp(16px,4vw,40px) 16px;background:var(--bg);border-block:1px solid var(--line);box-shadow:0 14px 24px rgba(31,52,56,.1)}
+ .menu.abierto{display:flex}.menu button{min-height:52px;padding:0;text-align:left;font-size:18px}.menu button+button{border-top:1px solid var(--line)}}
+#productos{min-height:100dvh;scroll-margin-top:88px}#grilla{scroll-margin-top:106px}
+#marca{width:auto;height:66px}
+.wa{display:grid;place-items:center;flex:none;width:58px;height:58px;border-radius:50%;background:#c5e6d0;color:#1f5a3d;box-shadow:0 3px 12px rgba(31,52,56,.14);transition:background .2s}
+.wa svg{width:29px;height:29px}.wa:hover{background:#b3dcc1}
+#flota{position:fixed;z-index:3;right:20px;bottom:20px;transition:opacity .2s,visibility .2s}
+#flota.oculto{opacity:0;visibility:hidden}
+.chico{width:44px;height:44px;box-shadow:none}.chico svg{width:23px;height:23px}
+@media(max-width:720px){.chico{margin-left:auto}}
+.ig{background:#f1d2e2;color:#99477a}.ig:hover{background:#eac2d6}
+.orilla{position:absolute;inset:auto clamp(16px,4vw,40px) 26px;height:56px}.orilla>svg{position:absolute;right:120px;bottom:0;width:1px;height:1px;overflow:visible;fill:none;stroke:var(--ink);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.redes{display:flex;gap:10px;margin-top:18px}.redes .wa{width:44px;height:44px;box-shadow:inset 0 0 0 1.5px #8cc4a1,0 3px 9px rgba(31,52,56,.24)}.redes .ig{box-shadow:inset 0 0 0 1.5px #dba9c5,0 3px 9px rgba(31,52,56,.24)}.redes svg{width:22px;height:22px}
+@media(max-width:720px){.orilla{height:52px}.orilla>svg{right:36px;stroke-width:1.5}}
+body:has(dialog[open]) #flota{display:none}
+.envio{display:flex;align-items:center;gap:10px;font-weight:500}.envio svg{width:26px;height:26px;flex:none}
+.hero{background:var(--cel);position:relative;overflow:hidden}
+.intro{height:320px;padding-block:40px}
+.intro>div:first-child{position:relative;z-index:1;width:46%}
+.intro p{margin-top:16px;font-size:18px;max-width:34ch}
+.escena{position:absolute;inset:0}.escena svg{overflow:visible}
+nav{display:flex;flex-wrap:wrap;gap:8px;padding-block:28px 20px}
+nav button{min-height:44px;padding:0 18px;border:1px solid var(--line);border-radius:99px}
+nav button:hover{border-color:var(--ink)}
+nav button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+#grilla{list-style:none;margin:0;padding:0 0 72px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px 24px}
+#grilla .abre{display:block;width:100%;text-align:left}
+.foto{position:relative;aspect-ratio:992/1182;background:var(--foto);border-radius:6px;overflow:hidden}
+.foto>img{transition:transform .5s}
+#grilla .abre:hover .foto>img{transform:scale(1.04)}
+.ver{position:absolute;left:12px;bottom:12px;display:flex;align-items:center;gap:8px;height:38px;padding:0 16px;border-radius:99px;background:var(--cel);font-size:15px;font-weight:500;transition:background .2s}.abre:hover .ver{background:#aed3e3}
+.ver svg{width:18px;height:18px;transition:transform .2s}.abre:hover .ver svg{transform:translateX(3px)}
+#grilla h3{font-size:19px;font-weight:600;margin:14px 0 0}
+
+.fin{background:var(--cel);overflow:hidden}
+.fin .w{position:relative;padding-block:32px 72px}
+@media(max-width:720px){.fin .w{padding-block:28px 94px}}
+.fin .envio{margin-top:8px}
+.fin h2{font-size:clamp(20px,2vw,24px);letter-spacing:-.02em}
+dialog{border:0;padding:0;margin:auto;width:min(980px,100% - clamp(32px,10vw,128px));max-width:none;max-height:min(100dvh - 64px,820px);background:var(--bg);color:inherit;border-radius:14px;overflow:auto;overscroll-behavior:contain}
+dialog::backdrop{background:rgba(31,52,56,.6)}
+.barra{position:sticky;top:0;z-index:2;height:0}
+#cerrar{position:absolute;top:16px;right:16px;width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:var(--bg)}#cerrar:hover{background:var(--cel)}#cerrar svg{width:22px;height:22px}
+.ficha{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:36px;padding:24px}
+.gal{position:relative}
+.tira{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;border-radius:6px;scrollbar-width:none}.tira::-webkit-scrollbar{display:none}
+.tira>div{flex:0 0 100%;aspect-ratio:992/1182;scroll-snap-align:start;background:var(--foto)}
+.fl{position:absolute;top:50%;translate:0 -50%;width:46px;height:46px;border-radius:50%;background:var(--bg);display:grid;place-items:center}
+.fl svg{width:20px;height:20px}.fl:disabled{opacity:.35;cursor:default}#ant{left:12px}#sig{right:12px}
+.num{position:absolute;right:12px;bottom:12px;background:var(--bg);border-radius:99px;padding:4px 12px;font-size:14px}
+.minis{display:flex;gap:8px;margin-top:10px}
+.minis button{width:64px;aspect-ratio:992/1182;border-radius:5px;overflow:hidden;border:2px solid transparent}
+.minis button[aria-current=true]{border-color:var(--ink)}
+.info{display:flex;flex-direction:column;gap:22px}
+.info h2{font-size:clamp(28px,3.4vw,38px);padding-right:44px}
+.info h3{font-size:15px;font-weight:600;margin-bottom:4px}
+.info b{display:block;font-size:30px;font-weight:500;line-height:1.2}
+.ops{display:flex;flex-wrap:wrap;margin-left:-10px}
+.ops button{width:44px;height:44px;border-radius:50%;display:grid;place-items:center}
+.ops i{width:24px;height:24px;border-radius:50%;border:1px solid rgba(0,0,0,.18)}
+.ops button[aria-pressed=true] i{box-shadow:0 0 0 3px var(--bg),0 0 0 4.5px var(--ink)}
+.ops i.negra{background:#1c1c1c}.ops i.cromada{background:linear-gradient(135deg,#f5f5f5,#8d9194 55%,#e4e6e7)}.ops i.dorada{background:linear-gradient(135deg,#f0dca4,#b08a35 60%,#e2c57d)}#cambia{margin-bottom:2px;color:var(--soft)}
+.fila{display:flex;align-items:center;min-height:32px}.fila .ops{margin-left:-7px}.fila .ops+.ops{margin-left:7px;padding-left:5px;background:linear-gradient(var(--line),var(--line)) 0 50%/1px 16px no-repeat}.fila .ops button{width:28px;height:36px}.fila .ops i{width:14px;height:14px}.fila .ops button[aria-pressed=true] i{box-shadow:0 0 0 2px var(--bg),0 0 0 3px var(--ink)}
+@media(max-width:900px){#grilla{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:720px){.intro{height:auto;padding-block:24px 0}.intro>div:first-child{width:auto}.escena{position:relative;height:170px}.escena svg{position:absolute;right:calc(-1*clamp(16px,4vw,40px));width:auto;max-width:none;aspect-ratio:1240/320}
+ dialog{width:calc(100% - clamp(32px,14vw,96px));max-height:calc(100dvh - 48px)}
+ .barra{height:48px;background:var(--bg)}#cerrar{top:2px;right:6px}#cerrar svg{width:20px;height:20px}
+ .ficha{grid-template-columns:minmax(0,1fr);gap:14px;padding:0 16px 16px}
+ /* La foto usa el alto que sobra: así color, estructura y altura entran en la pantalla. */
+ .tira>div{aspect-ratio:auto;height:clamp(170px,100dvh - 500px,78vw);overflow:hidden}
+ .tira img{object-fit:contain}.tira>div:first-child img{transform:scale(1.26);transform-origin:50% 52%}
+ .fl{width:40px;height:40px}.minis{display:none}
+ .info{gap:12px}.info h2{font-size:26px;padding:0}
+ #cols,#ests{margin-left:-6px}.ops button{height:40px}#cols{flex-wrap:nowrap}#cols button{flex:0 1 40px;width:auto}#cols i,#ests i{width:clamp(17px,5.2vw,21px);height:clamp(17px,5.2vw,21px)}
+ #cambia{font-size:clamp(12px,3.1vw,14px);margin:0}
+ .dato{display:flex;flex-wrap:wrap;align-items:baseline;gap:0 6px;padding-block:9px;border-block:1px solid var(--line)}.dato h3{margin:0}.dato h3{font-size:14px}.info b{font-size:18px;order:2;margin-left:auto}.dato span{font-size:13px;color:var(--soft)}
+ .info .envio{font-size:15px}
+}
+#mas{display:none}
+@media(max-width:720px){#mas{position:sticky;bottom:0;height:44px;margin-top:-44px;display:grid;place-items:end center;padding-bottom:6px;pointer-events:none;background:linear-gradient(transparent,var(--bg) 70%);transition:opacity .2s}#mas svg{width:22px;height:22px}#mas.fin-ficha{opacity:0}}
+@media(max-width:480px){#grilla .foto{aspect-ratio:5/7.1}#grilla .foto>img{object-fit:contain;object-position:top}#grilla{gap:28px 12px}.ver{left:8px;bottom:8px;height:34px;padding:0 12px;font-size:14px;gap:6px}#grilla h3{font-size:16px}.larga{flex-direction:column;align-items:flex-start}.larga .ops button{height:30px}.larga .ops+.ops{margin:4px 0 0 -7px;padding:0;background:none}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+.ops button:disabled,#ests button:disabled{opacity:.25;cursor:not-allowed}
+</style></head><body>
+<header id="cab"><div class="w"><button id="inicio" aria-label="Soltar, volver arriba"><img id="marca" src="logo.png" alt="" width="640" height="311"></button>
+<div class="menu" id="menu" role="group" aria-label="Categorías"></div>
+<a class="wa ig chico" data-ig target="_blank" rel="noopener" aria-label="Ver Instagram de Soltar"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077"/></svg></a>
+<button id="hamb" aria-label="Menú" aria-expanded="false" aria-controls="menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path class="a" d="M3 7h18M3 12h18M3 17h18"/><path class="x" d="m5 5 14 14M19 5 5 19"/></svg></button></div></header>
+<main>
+<div class="hero"><div class="w intro"><div><h1>Sillas, mesas y bancos a tu altura.</h1><p class="envio" data-envio>Hacemos envíos a todo el país</p></div><div class="escena" id="escena"></div></div></div>
+<div class="w" id="productos"><nav id="filtros" aria-label="Filtrar productos"></nav>
+<ul id="grilla"></ul></div>
+</main>
+<footer class="fin"><div class="w"><h2>¿Te gustó alguno? Escribinos y te ayudamos a elegir.</h2><p class="envio" data-envio>Hacemos envíos a todo el país</p><div class="redes"><a class="wa" data-wa target="_blank" rel="noopener" aria-label="Escribir por WhatsApp"></a><a class="wa ig" data-ig target="_blank" rel="noopener" aria-label="Ver Instagram de Soltar"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077"/></svg></a></div><div class="orilla"><svg viewBox="0 0 1 1" aria-hidden="true"><path transform="scale(.72) translate(-610 -384)" vector-effect="non-scaling-stroke" d="M-4000 384H200C300 384 370 374 432 338C484 308 546 311 562 345C538 336 515 345 517 362C519 380 560 384 610 384H5000"/></svg></div></div></footer>
+<a class="wa" id="flota" data-wa target="_blank" rel="noopener" aria-label="Escribir por WhatsApp"></a>
+<dialog id="dlg" aria-labelledby="nom">
+<div class="barra"><button id="cerrar" aria-label="Cerrar y volver al catálogo" title="Cerrar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="m5 5 14 14M19 5 5 19"/></svg></button></div>
+<div class="ficha"><div><div class="gal"><div class="tira" id="tira" tabindex="0" aria-label="Fotos del producto"></div>
+<button class="fl" id="ant" aria-label="Foto anterior"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="m15 5-7 7 7 7"/></svg></button><button class="fl" id="sig" aria-label="Foto siguiente"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="m9 5 7 7-7 7"/></svg></button><span class="num" id="num" aria-live="polite"></span></div><div class="minis" id="minis"></div></div>
+<div class="info"><h2 id="nom" tabindex="-1"></h2><div><h3>Color - <span id="colN" aria-live="polite"></span></h3><div id="cols" class="ops"></div></div><div><h3>Estructura - <span id="estN" aria-live="polite"></span></h3><p id="cambia">Es el mismo modelo y podés cambiarle la estructura.</p><div id="ests" class="ops"></div></div><div class="dato"><h3 id="altQ"></h3><b id="alt"></b><span id="altN"></span></div><p class="envio" data-envio>Hacemos envíos a todo el país</p></div></div>
+<div id="mas" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></div>
+</dialog>
+<script src="productos.js"></script><script src="escena.js"></script>
+<script>
+{
+const C=window.CATALOGO,P=C.productos,$=i=>document.getElementById(i);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const ICONO='<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>';
+const wa=t=>'https://wa.me/'+C.whatsapp.replace(/\D/g,'')+'?text='+encodeURIComponent(t);
+const cm=a=>!a.min?'A confirmar':a.min<a.max?`${a.min} a ${a.max} cm`:`${a.min} cm`;
+const nFotos=()=>p.fotos?.[[c.id,e.id].filter(Boolean).join('-')]||1;
+const foto=(p,c,e,i)=>`<img src="fotos/${[p.foto,c.id,e.id,i+1].filter(Boolean).join('-')}.jpg" alt="${esc(`${p.nombre}, ${c.nombre}, estructura ${e.nombre.toLowerCase()}${i?', foto '+(i+1):''}`)}" width="992" height="1182">`;
+const circ=(o,xs,act,ok=()=>true)=>`<div class="ops" data-o="${o}">${xs.map((x,k)=>`<button data-n="${k}" aria-pressed="${x===act}"${ok(x)?'':' disabled'} aria-label="${o==='c'?'Color':'Estructura'} ${esc(x.nombre.toLowerCase())}" title="${esc(x.nombre)}"><i class="${esc(x.id)}"${x.hex?` style="background:${esc(x.hex)}"`:''}></i></button>`).join('')}</div>`;
+// Combinaciones que no existen (sin: ['blanco-negra']): la estructura queda apagada y, si estaba elegida, pasa a otra.
+const hay=(p,c,e)=>!p.sin?.includes(c.id+'-'+e.id);
+const valida=(p,c,e)=>hay(p,c,e)?e:p.estructuras.find(x=>hay(p,c,x));
+// Lo elegido en cada producto: vale igual en el inicio y en la ficha.
+const sel=Object.fromEntries(P.map(p=>[p.id,{c:p.colores[0],e:p.estructuras[0]}]));
+document.querySelectorAll('[data-ig]').forEach(a=>{a.href=C.instagram});
+new IntersectionObserver(e=>$('flota').classList.toggle('oculto',e[0].isIntersecting)).observe(document.querySelector('.redes'));
+document.querySelectorAll('[data-wa]').forEach(a=>{a.href=wa('¡Hola! Vi el catálogo y quiero hacer una consulta.');a.insertAdjacentHTML('afterbegin',ICONO)});
+document.querySelectorAll('[data-envio]').forEach(x=>x.insertAdjacentHTML('afterbegin','<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" aria-hidden="true"><path d="M2 6h12v11H2zM14 10h4.500l3.500 3.500V17h-8z"/><circle cx="7" cy="17.500" r="2" fill="var(--bg)"/><circle cx="17.500" cy="17.500" r="2" fill="var(--bg)"/></svg>'));
+$('escena').innerHTML=escena();
+const nombres={Banqueta:'Banquetas',Mesa:'Mesas',Banco:'Bancos','Sillón':'Sillones'};let filtro='';
+const tarjeta=p=>{const {c,e}=sel[p.id];return `<button class="abre" data-id="${esc(p.id)}" aria-label="${esc(p.nombre)}, ver producto"><div class="foto">${foto(p,c,e,0)}<span class="ver">Ver producto<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-5-5 5 5-5 5"/></svg></span></div><h3>${esc(p.nombre)}</h3></button><div class="fila${p.colores.length>3?' larga':''}">${p.colores.length>1?circ('c',p.colores,c):''}${p.estructuras.length>1?circ('e',p.estructuras,e,x=>hay(p,c,x)):''}</div>`};
+// Marca lo elegido y cambia la foto de la tarjeta sin redibujarla.
+const refrescar=p=>{const li=document.querySelector(`[data-p="${p.id}"]`);if(!li)return;const {c,e}=sel[p.id],t=document.createElement('div');t.innerHTML=foto(p,c,e,0);const n=t.firstChild,im=li.querySelector('img');im.src=n.getAttribute('src');im.alt=n.alt;
+ for(const [o,xs,a] of[['c',p.colores,c],['e',p.estructuras,e]])[...li.querySelector(`[data-o=${o}]`)?.children||[]].forEach((b,k)=>{b.setAttribute('aria-pressed',xs[k]===a);b.disabled=o==='e'&&!hay(p,c,xs[k])})};
+const cats=['',...Object.keys(nombres)];
+$('menu').innerHTML=cats.map(t=>`<button data-t="${t}"><span>${nombres[t]||'Todos'}</span></button>`).join('');
+$('filtros').innerHTML=cats.map(t=>`<button data-t="${t}">${nombres[t]||'Todos'}</button>`).join('');
+const grilla=()=>{
+ document.querySelectorAll('[data-t]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.t===filtro));
+ $('grilla').innerHTML=P.filter(p=>!filtro||p.tipo===filtro).map(p=>`<li data-p="${esc(p.id)}">${tarjeta(p)}</li>`).join('')};
+const suave=()=>matchMedia('(prefers-reduced-motion:reduce)').matches?'instant':'smooth';
+const menu=v=>{$('menu').classList.toggle('abierto',v);$('hamb').setAttribute('aria-expanded',v)};
+$('filtros').onclick=e=>{const b=e.target.closest('button');if(b){filtro=b.dataset.t;grilla()}};
+// Desde el encabezado: muestra la categoría y lleva a los productos.
+$('menu').onclick=e=>{const b=e.target.closest('button');if(!b)return;filtro=b.dataset.t;grilla();menu(false);$(matchMedia('(max-width:720px)').matches?'productos':'grilla').scrollIntoView({behavior:suave()})};
+$('hamb').onclick=()=>menu(!$('menu').classList.contains('abierto'));
+$('inicio').onclick=()=>{menu(false);scrollTo({top:0,behavior:suave()})};
+addEventListener('click',e=>{if(!$('cab').contains(e.target))menu(false)});
+addEventListener('keydown',e=>{if(e.key==='Escape'&&$('menu').classList.contains('abierto')){menu(false);$('hamb').focus()}});
+// En la compu las categorías aparecen en el encabezado cuando los filtros de abajo ya no se ven.
+new IntersectionObserver(([x])=>$('cab').classList.toggle('baja',!x.isIntersecting&&x.boundingClientRect.top<200),{rootMargin:'-110px 0px 0px'}).observe($('filtros'));
+let p,c,e,i=0;
+const T=$('tira'),dlg=$('dlg');
+const marcar=()=>{const n=nFotos();for(const x of['num','ant','sig','minis'])$(x).hidden=n<2;$('num').textContent=`${i+1} de ${n}`;$('ant').disabled=i<1;$('sig').disabled=i>=n-1;[...$('minis').children].forEach((b,k)=>b.setAttribute('aria-current',k===i))};
+const ir=(k,suave=true)=>{i=Math.max(0,Math.min(k,nFotos()-1));T.scrollTo({left:i*T.clientWidth,behavior:suave&&!matchMedia('(prefers-reduced-motion:reduce)').matches?'smooth':'instant'});marcar()};
+const pintar=()=>{sel[p.id]={c,e};refrescar(p);const ks=[...Array(nFotos()).keys()];
+ T.innerHTML=ks.map(k=>`<div>${foto(p,c,e,k)}</div>`).join('');
+ $('minis').innerHTML=ks.map(k=>`<button data-k="${k}" aria-label="Ver foto ${k+1}">${foto(p,c,e,k)}</button>`).join('');
+ [...$('cols').children].forEach((b,k)=>b.setAttribute('aria-pressed',p.colores[k]===c));
+ [...$('ests').children].forEach((b,k)=>{b.setAttribute('aria-pressed',p.estructuras[k]===e);b.disabled=!hay(p,c,p.estructuras[k])});
+ $('colN').textContent=c.nombre;$('estN').textContent=e.nombre;ir(i,false)};
+const abrir=q=>{p=q;i=0;$('nom').textContent=p.nombre;({c,e}=sel[p.id]);$('altQ').textContent=p.altura.que;$('alt').textContent=cm(p.altura);$('altN').textContent=p.altura.min<p.altura.max?'Regulable':'';
+ $('cols').innerHTML=p.colores.map((x,k)=>`<button data-n="${k}" aria-label="${esc(x.nombre)}" title="${esc(x.nombre)}"><i style="background:${esc(x.hex)}"></i></button>`).join('');
+ $('ests').innerHTML=p.estructuras.map((x,k)=>`<button data-n="${k}" aria-label="${esc(x.nombre)}" title="${esc(x.nombre)}"><i class="${esc(x.id)}"></i></button>`).join('');$('cambia').hidden=p.estructuras.length<2;
+ if(!dlg.open){dlg.showModal();document.documentElement.style.overflow='hidden'}pintar();dlg.scrollTop=0;$('nom').focus({preventScroll:true});sigue()};
+// Flechita abajo solo si queda algo por ver.
+const sigue=()=>$('mas').classList.toggle('fin-ficha',dlg.scrollTop+dlg.clientHeight>dlg.scrollHeight-24);
+// Abrir y cerrar no dependen del historial del navegador: dentro de otra página puede no responder.
+// El historial solo se usa para que "atrás" en el celular cierre el producto.
+let marca=false;
+const mostrar=q=>{abrir(q);if(!marca)try{history.pushState({ficha:1},'');marca=true}catch{}};
+const cerrar=()=>{if(dlg.open)dlg.close()};
+dlg.addEventListener('close',()=>{document.documentElement.style.overflow='';if(p)document.querySelector(`[data-id="${p.id}"]`)?.focus({preventScroll:true})});
+addEventListener('popstate',()=>{marca=false;cerrar()});
+$('grilla').onclick=v=>{const o=v.target.closest('[data-n]');if(o){const q=P.find(x=>x.id===o.closest('li').dataset.p),k=o.parentNode.dataset.o;sel[q.id][k]=(k==='c'?q.colores:q.estructuras)[o.dataset.n];sel[q.id].e=valida(q,sel[q.id].c,sel[q.id].e);refrescar(q);return}const b=v.target.closest('[data-id]');if(b)mostrar(P.find(x=>x.id===b.dataset.id))};
+$('cerrar').onclick=cerrar;dlg.addEventListener('cancel',e=>{e.preventDefault();cerrar()});dlg.onclick=e=>{if(e.target===dlg)cerrar()};
+$('cols').onclick=v=>{const b=v.target.closest('button');if(b){c=p.colores[b.dataset.n];e=valida(p,c,e);i=0;pintar()}};
+$('ests').onclick=v=>{const b=v.target.closest('button');if(b){e=p.estructuras[b.dataset.n];i=0;pintar()}};
+$('minis').onclick=e=>{const b=e.target.closest('button');if(b)ir(+b.dataset.k)};
+$('ant').onclick=()=>ir(i-1);$('sig').onclick=()=>ir(i+1);
+dlg.addEventListener('keydown',e=>{const d={ArrowLeft:-1,ArrowRight:1}[e.key];if(d){e.preventDefault();ir(i+d)}});
+let tm;T.addEventListener('scroll',()=>{clearTimeout(tm);tm=setTimeout(()=>{const k=Math.round(T.scrollLeft/T.clientWidth);if(k!==i){i=k;marcar()}},90)});
+dlg.addEventListener('scroll',sigue);
+addEventListener('resize',()=>{if(dlg.open){ir(i,false);sigue()}});
+// El contorno de foco se muestra solo al navegar con el teclado.
+addEventListener('keydown',()=>document.body.classList.add('tecla'),true);addEventListener('pointerdown',()=>document.body.classList.remove('tecla'),true);
+grilla();
+// Un link con #banqueta-rombo abre directo ese producto.
+const directo=P.find(x=>'#'+x.id===location.hash);if(directo)abrir(directo);
+}
+</script></body></html>
